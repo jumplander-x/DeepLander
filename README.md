@@ -1,419 +1,175 @@
 <div align="center">
 
-  <h1>🟢 JumpLander Landing Page</h1>
+<a href="https://jumplander.org/fa/home">
+  <img src="https://www.jumplander.org/assets/images/logo/logo-jumplander-v2.png" alt="JumpLander" width="260">
+</a>
+
+# JumpLander
+
+**Building AI agents & infrastructure.**  
+**ساخت ایجنت‌ها و زیرساخت مهندسی هوش مصنوعی.**
+
+[![Official website](https://img.shields.io/badge/Website-JumpLander.org-8BC34A?style=flat-square&labelColor=121416)](https://jumplander.org/fa/home)
+[![GitHub](https://img.shields.io/badge/GitHub-Projects-181B1E?style=flat-square&logo=github&logoColor=white)](https://github.com/jumplander-readme)
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Models%20%26%20Data-8BC34A?style=flat-square&labelColor=121416)](https://huggingface.co/jumplander)
+
+[Website](https://jumplander.org/fa/home) · [JX](https://jumplander.org/fa/jx) · [JumpPedia](https://jumplander.org/fa/pedia) · [Academy](https://jumplander.org/fa/academy) · [Documentation](https://jumplander.org/fa/docs) · [فارسی](#فارسی)
+
+</div>
+
+---
+
+## About JumpLander
+
+JumpLander is an independent AI engineering project building practical software-development agents, prompt and skill engineering tools, model research infrastructure, and technical learning resources.
+
+Our first agent, **JX**, focuses on software engineering: understanding actual repositories, planning work, reviewing changes and verifying results. The long-term goal is to develop reusable infrastructure for specialized agents, while keeping their individual products, capabilities, and release status distinct.
+
+This repository contains the **standalone JumpLander introduction page**, not the JX runtime or the full production website. The page presents the ecosystem and links to official resources. It does not host model inference, collect API keys, register users or sell AI subscriptions.
+
+## Ecosystem
+
+| Project | Focus | Current status |
+| :--- | :--- | :--- |
+| **[JX](https://jumplander.org/fa/jx)** | Software engineering agent, repository-aware workflows, changes and verification | Active development; separate local Python runtime is planned. The website is for introduction and demo. |
+| **[JumpPedia Tools](https://jumplander.org/fa/pedia)** | Local workspace for prompt engineering, skills and agent design | Local 1.0.0-rc.2 release candidate: 17 tools, personal AvalAI API key, optional local history and bilingual documentation. Public source release follows license selection. |
+| **Model Studio** | Research and evaluation workspace for models and datasets | Candidate under development and target-environment testing. See the [roadmap](https://jumplander.org/fa/roadmap). |
+| **[JumpPedia](https://jumplander.org/fa/pedia)** | Technical knowledge, prompts, skills and community | Knowledge and educational content; separate from standalone tools. |
+| **[Academy](https://jumplander.org/fa/academy)** | AI engineering education and tutorials | Educational resources and learning tracks. |
+| **[Models & datasets](https://huggingface.co/jumplander)** | Programming, agent workflows and model research | Discover published artifacts and their individual documentation and licenses. |
+
+> Product capabilities are described according to their verified or planned status. A UI demo, a release candidate, and a production-ready runtime are not interchangeable.
+
+## Development principles
+
+### Local-first tools and source releases
+
+- Build independently runnable applications; the official website serves as their entry point, introduction and demo.
+- Where a tool requires model inference, let the user connect their own API key (BYOK). Provider usage and charges are separate from JumpLander; local interfaces do not imply offline inference.
+- Design JX around controlled tool access, local projects, persistent conversation state, reviewable changes and measurable outcomes. These are engineering goals for the planned local runtime, not claims that the current web demo already provides native terminal and browser access.
+- Release individual projects after testing and selection of a suitable public code license. Do not equate public source visibility with an open-source license.
+
+### Knowledge and specialist services
+
+JumpPedia knowledge, educational material, prompts and skills remain distinct from the standalone application runtime. Premium specialist content and future bespoke organizational-agent development are separate value and revenue paths; they do not require turning local tools into a hosted subscription platform.
+
+### Research directions
+
+- Repository understanding, controlled tool use, patch review and software verification.
+- Persistent memory, context selection, measured token consumption and cost per successful task.
+- Model development, structured datasets, lightweight model experiments and evaluation.
+- Persian and English technical resources, prompt contracts and reusable Agent Skills.
+
+## Landing page design
+
+The current index.html uses JumpLander's black background, neutral charcoal cards, green #8BC34A accents, rounded surfaces and a developer-focused visual language. The hero visual presents the complete JumpLander ecosystem: JX, JumpPedia, Model Studio, Academy and research infrastructure. It is an informational ecosystem map, not an interactive simulator or claim of live model performance.
+
+| Technology | Purpose |
+| :--- | :--- |
+| HTML5 | Semantic, accessible page structure |
+| Inline CSS | Responsive dark design without a CDN or build step |
+| Native JavaScript | Mobile navigation only |
+| Inline SVG | Lightweight interface icons |
+| Vazirmatn | Embedded Persian typography under its SIL Open Font License |
+| WebP | Embedded brand logo |
+| Schema.org JSON-LD | Organization metadata |
   
-  <p>
-    <strong>Official landing page for the JumpLander AI engineering ecosystem</strong>
-  </p>
+The page is self-contained: the font and logo are embedded; the ecosystem map is built with HTML/CSS and inline icons. It does not need PHP, a database, Tailwind CDN or Node.js.
 
-  <p>
-    <strong>صفحه فرود رسمی برای اکوسیستم مهندسی هوش مصنوعی جامپ‌لندر</strong>
-  </p>
-
-  <p>
-    <a href="https://jumplander.org">
-      <img src="https://img.shields.io/badge/WEBSITE-JumpLander.org-4b5d2a?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website" />
-    </a>
-    <a href="https://huggingface.co/jumplander">
-      <img src="https://img.shields.io/badge/Hugging%20Face-Datasets%20%26%20Models-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
-    </a>
-    <a href="https://github.com/jumplander-readme">
-      <img src="https://img.shields.io/badge/GitHub-Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-    </a>
-  </p>
-
-  <p>
-    <img src="https://img.shields.io/badge/Status-Active%20Development-819e2e?style=flat-square" alt="Status" />
-    <img src="https://img.shields.io/badge/Tech-HTML5%20%7C%20TailwindCSS-24292d?style=flat-square" alt="Tech Stack" />
-    <img src="https://img.shields.io/badge/Design-Dark%20Developer%20UI-001405?style=flat-square" alt="Design" />
-  </p>
-
-</div>
-
-<br />
-
-<div align="center">
-  <img src="https://www.jumplander.org/assets/images/logo/logo-jumplander-v2.png" alt="JumpLander Logo" width="220" />
-</div>
-
-<br />
-
----
-
-# 🧠 About the Project
-
-This repository contains the source code for the **JumpLander Landing Page**.
-
-The landing page introduces **JumpLander** as an AI engineering project focused on software development, coding agents, developer tools, programming datasets, lightweight model experiments, documentation, and research-driven workflows.
-
-JumpLander is being developed step by step as a practical ecosystem for developers, especially Persian-speaking programmers who need better access to AI-assisted programming resources, technical documentation, and developer-focused tools.
-
-This page is designed to communicate JumpLander’s technical direction clearly, without unsupported claims or unrealistic product promises.
-
----
-
-# 🧠 درباره پروژه
-
-این مخزن شامل سورس‌کد صفحه فرود **JumpLander** است.
-
-این صفحه، جامپ‌لندر را به‌عنوان یک پروژه مهندسی هوش مصنوعی برای توسعه نرم‌افزار معرفی می‌کند؛ پروژه‌ای متمرکز بر ایجنت‌های کدنویسی، ابزارهای توسعه‌دهنده، دیتاست‌های برنامه‌نویسی، آزمایش مدل‌های سبک، مستندات فنی و جریان‌های کاری پژوهش‌محور.
-
-جامپ‌لندر به‌صورت مرحله‌به‌مرحله در حال توسعه است و هدف آن ساخت یک اکوسیستم واقعی برای توسعه‌دهندگان، به‌ویژه برنامه‌نویسان فارسی‌زبان است.
-
-این صفحه برای معرفی مسیر فنی جامپ‌لندر طراحی شده است؛ بدون ادعاهای غیرقابل اثبات، بدون نمایش اغراق‌آمیز، و با تمرکز بر خروجی‌های واقعی و قابل بررسی.
-
----
-
-# 🎯 Purpose
-
-The purpose of this landing page is to present JumpLander as a serious technical project in the field of AI-assisted software development.
-
-It highlights the main areas of work:
-
-- Developer tools
-- Coding-agent workflows
-- Programming datasets
-- Lightweight model experiments
-- Repository understanding
-- AI-assisted debugging and refactoring
-- Persian and English technical resources
-- Research and documentation around software engineering AI
-
----
-
-# 🎯 هدف پروژه
-
-هدف این صفحه فرود، معرفی جامپ‌لندر به‌عنوان یک پروژه جدی و فنی در حوزه توسعه نرم‌افزار با کمک هوش مصنوعی است.
-
-این صفحه روی حوزه‌های اصلی فعالیت جامپ‌لندر تمرکز دارد:
-
-- ابزارهای توسعه‌دهنده
-- جریان‌های کاری ایجنت‌های کدنویسی
-- دیتاست‌های برنامه‌نویسی
-- آزمایش مدل‌های سبک
-- درک ساختار مخزن‌های کد
-- دیباگ و ریفکتور با کمک هوش مصنوعی
-- منابع فنی فارسی و انگلیسی
-- پژوهش و مستندسازی در حوزه AI برای مهندسی نرم‌افزار
-
----
-
-# ✨ Design Features
-
-- **Developer-first interface**  
-  Dark, technical, IDE-inspired visual direction.
-
-- **Minimal frontend stack**  
-  Built with HTML5 and Tailwind CSS using CDN-based styling.
-
-- **Responsive layout**  
-  Designed for desktop, tablet, and mobile screens.
-
-- **Lightweight implementation**  
-  No heavy JavaScript framework or complex frontend build pipeline.
-
-- **Technical identity**  
-  Uses terminal-like UI, code-style typography, green accents, and structured sections.
-
-- **Brand consistency**  
-  Uses JumpLander’s dark green visual language and engineering-focused tone.
-
----
-
-# ✨ ویژگی‌های طراحی
-
-- **رابط توسعه‌دهنده‌محور**  
-  طراحی تاریک، فنی و الهام‌گرفته از محیط‌های IDE.
-
-- **استک ساده و سبک**  
-  ساخته‌شده با HTML5 و Tailwind CSS به‌صورت CDN.
-
-- **طراحی واکنش‌گرا**  
-  مناسب برای دسکتاپ، تبلت و موبایل.
-
-- **پیاده‌سازی سبک**  
-  بدون فریم‌ورک سنگین جاوااسکریپت و بدون پیچیدگی Build Pipeline.
-
-- **هویت فنی**  
-  استفاده از ظاهر ترمینال، تایپوگرافی کدنویسی، رنگ‌های سبز تیره و بخش‌بندی مهندسی‌شده.
-
-- **هماهنگی با برند**  
-  استفاده از زبان بصری سبز تیره جامپ‌لندر و لحن فنی، جدی و آینده‌محور.
-
----
-
-# 🏗️ Project Structure
-
-# 🏗️ Project Structure
+## Project structure
 
 ```text
-jumplander-landing/
-├── index.html          # Main landing page
-├── README.md           # Project documentation
-└── CNAME               # Custom domain configuration, if used
+/
+├── index.html       # Standalone JumpLander introduction page
+├── README.md        # This repository's documentation
+└── CNAME            # Optional; keep existing custom-domain configuration if present
 ```
 
----
+The two files do not replace the live PHP website or the individual software repositories. If this repository already uses GitHub Pages or a custom domain, keep its existing configuration.
 
-# 🏗️ ساختار پروژه
+## Quick start
 
-```text
-jumplander-landing/
-├── index.html          # فایل اصلی صفحه فرود
-├── README.md           # مستندات پروژه
-└── CNAME               # تنظیمات دامنه اختصاصی، در صورت استفاده
-```
-
----
-
-# 🧩 Main Sections
-
-The landing page is organized around JumpLander’s current technical direction:
-
-| Section | Purpose |
-| :--- | :--- |
-| **Hero** | Introduces JumpLander as an AI engineering project for software development. |
-| **Focus Areas** | Presents developer tools, coding agents, and programming datasets. |
-| **Projects** | Highlights JumpPedia, coding-agent research, and dataset work. |
-| **Research Direction** | Explains repository intelligence, lightweight model experiments, agent workflow design, and Persian developer resources. |
-| **Maintainer** | Introduces the project maintainer and links to official channels. |
-
----
-
-# 🧩 بخش‌های اصلی صفحه
-
-صفحه فرود بر اساس مسیر فنی فعلی جامپ‌لندر ساختاردهی شده است:
-
-| بخش | هدف |
-| :--- | :--- |
-| **Hero** | معرفی جامپ‌لندر به‌عنوان پروژه مهندسی هوش مصنوعی برای توسعه نرم‌افزار. |
-| **Focus Areas** | معرفی ابزارهای توسعه‌دهنده، ایجنت‌های کدنویسی و دیتاست‌های برنامه‌نویسی. |
-| **Projects** | نمایش مسیرهایی مثل JumpPedia، پژوهش ایجنت‌های کدنویسی و دیتاست‌ها. |
-| **Research Direction** | توضیح پژوهش روی درک مخزن کد، مدل‌های سبک، طراحی جریان کاری ایجنت‌ها و منابع فارسی. |
-| **Maintainer** | معرفی توسعه‌دهنده پروژه و لینک‌های رسمی. |
-
----
-
-# 🚀 Quick Start
-
-To run the project locally:
-
-```bash
-# 1. Clone the repository
-git clone https://github.com/jumplander-readme/jumplander-landing.git
-
-# 2. Navigate to the project directory
-cd jumplander-landing
-
-# 3. Open index.html in your browser
-```
-
-You can also use a local development server:
-
-```bash
-# Using VS Code Live Server extension
-# Right-click index.html → Open with Live Server
-```
-
-Or with Python:
+Download the current repository using GitHub's Code menu or clone the URL shown there. Open index.html in a browser. Alternatively, serve the repository locally for testing:
 
 ```bash
 python -m http.server 8000
 ```
 
-Then open:
+Open [http://localhost:8000](http://localhost:8000). No API key, dependency install or authentication is required for this static page.
 
-```text
-http://localhost:8000
-```
+## Official links
 
----
+- Website: [jumplander.org](https://jumplander.org/)
+- JX introduction: [jumplander.org/fa/jx](https://jumplander.org/fa/jx)
+- JumpPedia: [jumplander.org/fa/pedia](https://jumplander.org/fa/pedia)
+- Academy: [jumplander.org/fa/academy](https://jumplander.org/fa/academy)
+- Documentation: [jumplander.org/fa/docs](https://jumplander.org/fa/docs)
+- Articles: [jumplander.org/fa/blogs](https://jumplander.org/fa/blogs)
+- Roadmap: [jumplander.org/fa/roadmap](https://jumplander.org/fa/roadmap)
+- GitHub: [jumplander-readme](https://github.com/jumplander-readme)
+- Hugging Face: [jumplander](https://huggingface.co/jumplander)
+- Contact: [jumplander.org/fa/contact](https://jumplander.org/fa/contact)
 
-# 🚀 شروع سریع
+Dedicated product repository links should be added only once their public URLs are confirmed.
 
-برای اجرای پروژه روی سیستم خود:
+## Contributing
 
-```bash
-# 1. کلون کردن مخزن
-git clone https://github.com/jumplander-readme/jumplander-landing.git
+Technical suggestions, documentation corrections, Persian/English improvements, accessibility reviews and reproducible bug reports are welcome through the relevant repository. For a report, include the project version, environment, steps to reproduce and the observed result. Do not include personal API keys, workspace databases, user data or proprietary assets in a contribution.
 
-# 2. ورود به پوشه پروژه
-cd jumplander-landing
+**Maintainer:** Os Odyssey — Founder / Developer of JumpLander · [GitHub](https://github.com/osodyssey)
 
-# 3. باز کردن فایل index.html در مرورگر
-```
+## License
 
-همچنین می‌توانید از یک سرور محلی استفاده کنید:
-
-```bash
-# با استفاده از افزونه Live Server در VS Code
-# روی فایل index.html راست‌کلیک کنید و گزینه Open with Live Server را بزنید
-```
-
-یا با Python:
-
-```bash
-python -m http.server 8000
-```
-
-سپس این آدرس را باز کنید:
-
-```text
-http://localhost:8000
-```
+This README does not grant a public software license. Refer to the repository's existing LICENSE file for the applicable terms; individual code, datasets, models and documentation may have different licenses. The embedded Vazirmatn font in the landing page is separately covered by its included SIL Open Font License. JumpLander names and visual assets remain distinct brand assets. Always review the exact license of a specific downloadable product before reuse or redistribution.
 
 ---
 
-# 🌐 Official Links
+## فارسی
 
-- Website: **[https://jumplander.org](https://jumplander.org)**
-- Hugging Face: **[https://huggingface.co/jumplander](https://huggingface.co/jumplander)**
-- GitHub: **[https://github.com/jumplander-readme](https://github.com/jumplander-readme)**
+<div dir="rtl">
 
----
+### درباره جامپ‌لندر
 
-# 🌐 لینک‌های رسمی
+جامپ‌لندر پروژه مستقلی در حوزه مهندسی هوش مصنوعی است که روی ساخت ایجنت‌های هوش مصنوعی، ابزارهای مستقل توسعه نرم‌افزار، مهندسی پرامپت و مهارت، استودیوی پژوهش مدل و منابع آموزشی تمرکز دارد.
 
-- وب‌سایت: **[https://jumplander.org](https://jumplander.org)**
-- Hugging Face: **[https://huggingface.co/jumplander](https://huggingface.co/jumplander)**
-- GitHub: **[https://github.com/jumplander-readme](https://github.com/jumplander-readme)**
+**JX** اولین ایجنت تخصصی جامپ‌لندر برای توسعه نرم‌افزار است. هدف، ایجاد یک هسته قابل توسعه برای درک پروژه، برنامه‌ریزی، تغییرات قابل بازبینی و تأیید نتیجه است؛ نه یک چت‌بات همه‌کاره. این مخزن فقط سورس صفحه معرفی مستقل جامپ‌لندر را شامل می‌شود، نه موتور اجرایی JX یا سورس کامل وب‌سایت اصلی.
 
----
+### محصولات و وضعیت فعلی
 
-# 🛠️ Technical Stack
+| پروژه | کاربرد | وضعیت |
+| :--- | :--- | :--- |
+| **[JX](https://jumplander.org/fa/jx)** | ایجنت تخصصی مهندسی نرم‌افزار | در حال توسعه؛ هسته مستقل Python و اجرای محلی در برنامه توسعه قرار دارند. |
+| **[JumpPedia Tools](https://jumplander.org/fa/pedia)** | مهندسی پرامپت، مهارت و طراحی ایجنت | نسخه محلی کاندید انتشار 1.0.0-rc.2 با ۱۷ ابزار و اتصال AvalAI؛ انتشار عمومی پس از تعیین مجوز. |
+| **Model Studio** | پژوهش، آزمایش و آموزش مدل | کاندید توسعه و تست روی زیرساخت‌های مقصد؛ [مسیر توسعه](https://jumplander.org/fa/roadmap). |
+| **[JumpPedia](https://jumplander.org/fa/pedia)** | دانشنامه، پرامپت، مهارت و مشارکت تخصصی | بخش دانش و منابع فنی مستقل از ابزار دانلودی. |
+| **[Academy](https://jumplander.org/fa/academy)** | آموزش مهندسی هوش مصنوعی | مطالب و آموزش‌های کاربردی. |
+| **[Hugging Face](https://huggingface.co/jumplander)** | دیتاست و مدل‌های پژوهشی | منابع منتشرشده با مستندات و مجوز جداگانه. |
 
-| Technology | Usage |
-| :--- | :--- |
-| **HTML5** | Page structure |
-| **Tailwind CSS** | Styling and responsive layout |
-| **Vazirmatn** | Persian typography |
-| **JetBrains Mono** | Code-style typography |
-| **Font Awesome** | Icons |
-| **Schema.org JSON-LD** | Basic structured data |
+### سیاست فعلی
 
----
+- انتشار ابزارهای مستقل برای اجرای محلی، پس از تکمیل تست و تعیین مجوز هر مخزن؛ وب‌سایت صرفاً معرفی و دمو.
+- استفاده از کلید API شخصی کاربر (BYOK) برای مدل‌های آنلاین. هزینه مدل مستقیماً متعلق به حساب کاربر نزد ارائه‌دهنده است.
+- تمرکز JX روی توسعه نرم‌افزار؛ مدیریت دسترسی، حافظه پروژه، مصرف توکن و آزمون واقعی جزو اهداف مهندسی نسخه Local هستند.
+- منابع آموزشی جامپ‌پدیا و آکادمی در کنار محتوای ممتاز مانند مهارت و پرامپت؛ خدمات طراحی ایجنت تخصصی سازمانی مسیر توسعه آینده است.
+- اعلام دقیق وضعیت: تحقیق، پیش‌نمایش، نسخه کاندید یا نسخه منتشرشده. هیچ لینک دانلود یا قابلیت اجرایی تأییدنشده به‌عنوان قابلیت آماده معرفی نمی‌شود.
 
-# 🛠️ استک فنی
+### طراحی و اجرا
 
-| فناوری | کاربرد |
-| :--- | :--- |
-| **HTML5** | ساختار صفحه |
-| **Tailwind CSS** | استایل‌دهی و طراحی واکنش‌گرا |
-| **Vazirmatn** | تایپوگرافی فارسی |
-| **JetBrains Mono** | تایپوگرافی کدنویسی |
-| **Font Awesome** | آیکون‌ها |
-| **Schema.org JSON-LD** | داده ساختاریافته پایه |
+صفحه معرفی هماهنگ با زبان بصری فعلی جامپ‌لندر است: پس‌زمینه سیاه، کادرهای طوسی خنثی، رنگ سبز برند، تایپوگرافی فارسی، ناوبری واکنش‌گرا و نقشه معرفی کامل اکوسیستم جامپ‌لندر. همه استایل‌ها و دارایی‌های نمایشی داخل همان index.html قرار دارند تا برای مشاهده به نصب وابستگی نیاز نباشد.
 
----
+فایل index.html را در مرورگر باز کنید یا با فرمان python -m http.server 8000 از پوشه مخزن اجرا کنید. فایل README.md مستندات مخزن است. اگر مخزن از GitHub Pages یا دامنه اختصاصی استفاده می‌کند، تنظیمات و فایل CNAME فعلی آن را حفظ کنید.
 
-# 🧭 Current Direction
+### مشارکت و مجوز
 
-JumpLander is currently focused on building a realistic technical foundation around AI-assisted software development.
+پیشنهاد فنی، اصلاح UI و دسترس‌پذیری، مستندات و گزارش خطا با مراحل بازتولید ارزشمند است. کلید API و داده محلی یا شخصی را در مخزن قرار ندهید. شرایط استفاده و بازنشر هر پروژه طبق فایل LICENSE همان مخزن مشخص می‌شود؛ نشان تجاری و فونت همراه، مجوزهای مستقل دارند.
 
-Current priorities include:
+**توسعه‌دهنده:** Os Odyssey · [GitHub](https://github.com/osodyssey)
 
-- Improving the public website and landing pages
-- Publishing programming datasets
-- Writing technical articles and documentation
-- Testing coding-agent workflows
-- Exploring lightweight model behavior
-- Building early developer tools
-- Supporting Persian-speaking developers with better AI programming resources
-
----
-
-# 🧭 مسیر فعلی پروژه
-
-جامپ‌لندر در حال حاضر روی ساخت یک پایه فنی واقعی برای توسعه نرم‌افزار با کمک هوش مصنوعی تمرکز دارد.
-
-اولویت‌های فعلی پروژه شامل موارد زیر است:
-
-- بهبود وب‌سایت عمومی و صفحات فرود
-- انتشار دیتاست‌های برنامه‌نویسی
-- نوشتن مقاله‌ها و مستندات فنی
-- آزمایش جریان‌های کاری ایجنت‌های کدنویسی
-- بررسی رفتار مدل‌های سبک
-- ساخت ابزارهای اولیه برای توسعه‌دهندگان
-- کمک به برنامه‌نویسان فارسی‌زبان برای دسترسی بهتر به منابع AI و برنامه‌نویسی
-
----
-
-# 🤝 Contributing
-
-Contributions, suggestions, and technical feedback are welcome.
-
-Useful contribution areas include:
-
-- Landing page improvements
-- UI/UX refinements
-- Accessibility improvements
-- Documentation fixes
-- Persian and English copy improvements
-- Technical content suggestions
-- Developer workflow ideas
-
----
-
-# 🤝 همکاری
-
-مشارکت، پیشنهاد و بازخورد فنی ارزشمند است.
-
-حوزه‌های مناسب برای همکاری:
-
-- بهبود صفحه فرود
-- اصلاحات UI/UX
-- بهبود دسترس‌پذیری
-- اصلاح مستندات
-- بهبود متن فارسی و انگلیسی
-- پیشنهاد محتوای فنی
-- ایده‌های مربوط به جریان کاری توسعه‌دهنده
-
----
-
-# 👤 Maintainer
-
-**Os Odyssey**  
-Founder / Developer of JumpLander
-
-GitHub: **[https://github.com/osodyssey](https://github.com/osodyssey)**
-
----
-
-# 👤 توسعه‌دهنده
-
-**Os Odyssey**  
-بنیان‌گذار / توسعه‌دهنده جامپ‌لندر
-
-GitHub: **[https://github.com/osodyssey](https://github.com/osodyssey)**
-
----
-
-# 📄 License
-
-License information should be defined clearly in the repository `LICENSE` file.
-
-Different parts of the JumpLander ecosystem may use different licenses depending on whether they are code, datasets, documentation, or research assets.
-
----
-
-# 📄 مجوز
-
-اطلاعات مجوز باید به‌صورت شفاف در فایل `LICENSE` مشخص شود.
-
-بخش‌های مختلف اکوسیستم جامپ‌لندر ممکن است بسته به نوع محتوا، کد، دیتاست یا مستندات، مجوزهای متفاوتی داشته باشند.
+</div>
 
 ---
 
 <div align="center">
-  <p>
-    <sub>JumpLander — Building practical AI engineering infrastructure for software development.</sub>
-  </p>
-
-  <p>
-    <sub>جامپ‌لندر — ساخت زیرساخت مهندسی هوش مصنوعی برای توسعه نرم‌افزار.</sub>
-  </p>
-
-  <p>
-    <a href="https://jumplander.org">Visit Official Website</a>
-  </p>
+  <strong>JumpLander — Building AI agents &amp; infrastructure.</strong><br>
+  <a href="https://jumplander.org/">Official website</a> · <a href="https://github.com/jumplander-readme">GitHub</a> · <a href="https://huggingface.co/jumplander">Hugging Face</a>
 </div>
